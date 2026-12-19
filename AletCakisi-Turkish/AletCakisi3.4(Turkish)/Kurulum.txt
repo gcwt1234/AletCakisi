@@ -1,0 +1,3 @@
+Alet Çakısı 3.0 KURULUM-->
+
+Sadece KURULUM.bat dosyasını çalıştırın!
